@@ -1,6 +1,6 @@
 const { Client, GatewayIntentBits, REST, Routes } = require('discord.js');
 
-const TOKEN = 'MTQ2ODIyNjgzMDY0ODQ3OTc0NA.GU1BQI.w6WZ-HMXs-eERIuamSy0cjZyVHDnAZzEgI4l-U';
+const TOKEN = 'mSy0cjZyVHDnAZzEgI4l-U';
 const APPLICATION_ID = '1468226830648479744'; // من Developer Portal > General Information
 
 const client = new Client({ 
